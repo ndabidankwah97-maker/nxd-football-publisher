@@ -1,0 +1,11 @@
+name = "nxd-football-publisher"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[triggers]
+crons = ["0 */3 * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nxd-football-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
