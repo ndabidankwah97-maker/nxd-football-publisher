@@ -8,4 +8,4 @@ crons = ["0 */3 * * *"]
 [[d1_databases]]
 binding = "DB"
 database_name = "nxd-football-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "00a5e78c-4131-4da5-94c4-102df1a0bffd"
